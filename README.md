@@ -1,6 +1,6 @@
 # ZRH Flughafen-Manager
 
-Ein Wirtschafts- und Betriebsspiel: Du bist der Flughafen Zürich. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt.
+Ein Wirtschafts- und Betriebsspiel: Du führst einen Flughafen. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt. Das Spiel läuft in Echtzeit, auch wenn es geschlossen ist.
 
 ## ▶ Jetzt spielen: https://kevinspillmann2-arch.github.io/zrh-flughafen-manager/
 
@@ -8,7 +8,10 @@ Diesen Link kannst du weitergeben. Er zeigt immer die neueste Version.
 
 ## Was du managst
 
-- **Echtes Layout von Zürich:** Pisten 10/28, 14/32 und 16/34, das Rollwegnetz und 252 Standplätze (Dock A, B/D, E, Echo Nord, Zone West, Remote-Bereiche, Werft, Business Aviation)
+- **Drei echte Flughäfen:** Zürich (Pisten 10/28, 14/32, 16/34, Docks A, B/D, E), London Heathrow (zwei parallele Pisten, Terminals 2 bis 5) und Frankfurt (vier Pisten, Terminal 1 bis 3, CargoCity)
+- **Eigener Flughafen:** Zeichne Pisten, Rollwege mit Kurven, Vorfelder, Terminals, Standplätze und Enteisungsplätze frei auf ein leeres Feld
+- **Mehrere Spielstände**, zum Beispiel einer pro Flughafen, mit Export und Import als Datei
+- **Einstellungen** (Schwierigkeit, Farbschema, Karte) und ein Tutorial für neue Spielstände
 - **Bodenabfertigung** jedes Flugzeugs: Gepäck, Reinigung, Catering, Betankung, Wasser, Pushback, Busse, Bodenstrom, PRM, Fracht, Enteisung
 - **Schengen und Nicht-Schengen**, Sicherheits- und Passkontrolle, Umsteiger mit Mindestumsteigezeit
 - **Schichtplan** (Früh, Spät, Nacht), Personal einstellen, Fahrzeuge kaufen, Fremdfirmen mieten
@@ -33,4 +36,4 @@ Eine einzige HTML-Datei ohne Abhängigkeiten (HTML, CSS, JavaScript, Canvas). De
 ## Daten und Hinweise
 
 - Karte (Pisten, Rollwege, Gebäude, Standplätze): © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), lizenziert unter der [ODbL](https://opendatacommons.org/licenses/odbl/).
-- Inoffizielles Fanprojekt. Kein Bezug zur Flughafen Zürich AG oder zu den genannten Airlines. Firmen der Bodenabfertigung sind erfunden, Flugpläne und Zahlen sind vereinfacht.
+- Inoffizielles Fanprojekt. Kein Bezug zur Flughafen Zürich AG, zu Heathrow Airport Limited, zur Fraport AG oder zu den genannten Airlines. Firmen der Bodenabfertigung sind erfunden, Flugpläne und Zahlen sind vereinfacht.

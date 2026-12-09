@@ -1,7 +1,7 @@
 {
   "name": "ZRH Flughafen-Manager",
   "short_name": "ZRH Manager",
-  "description": "Flughafen Zürich managen: Standplätze, Bodendienste, Schichten, Slots, Winterdienst.",
+  "description": "Flughäfen Zürich, London Heathrow und Frankfurt managen oder einen eigenen bauen: Standplätze, Bodendienste, Schichten, Slots, Winterdienst.",
   "lang": "de-CH",
   "start_url": "./",
   "scope": "./",
