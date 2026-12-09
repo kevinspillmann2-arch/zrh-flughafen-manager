@@ -196,6 +196,8 @@ input[type=range]{width:100%;height:40px;accent-color:var(--red);margin:0}
 .appbar a,.appbar button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:transparent;border:1px solid #555;padding:7px 11px;cursor:pointer;text-decoration:none;white-space:nowrap}
 .appbar a:hover,.appbar button:hover{border-color:#fff}
 .appbar button[hidden]{display:none}
+.updbar{background:#e4002b;color:#fff;padding:10px max(3vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-weight:600}
+.updbar a,.updbar button{font:inherit;color:#e4002b;background:#fff;border:0;padding:6px 12px;cursor:pointer;text-decoration:none;font-weight:700}
 </style>
 </head>
 <body>
@@ -1482,16 +1484,29 @@ function start(data){
  syncFees();setSpd(1);route();requestAnimationFrame(frame);
 }
 addEventListener('visibilitychange',()=>{if(document.hidden&&S)save()});
+addEventListener('pagehide',()=>{if(S)save()});
 window.__zrh=()=>({S,ST,spd,view,run:n=>{const t0=performance.now();for(let i=0;i<n;i++)step();render();return performance.now()-t0}});
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
 <script>
 (()=>{
- const web=/^https?:$/.test(location.protocol)&&!window.claude;
+ if(window.claude)return;
+ const V='3.0.1',PAGES='https://kevinspillmann2-arch.github.io/zrh-flughafen-manager/',DL='https://github.com/kevinspillmann2-arch/zrh-flughafen-manager/releases/latest/download/zrh-flughafen-manager.html';
+ const web=/^https?:$/.test(location.protocol);
+ function bar(h){let b=document.getElementById('upd');if(!b){b=document.createElement('div');b.id='upd';b.className='updbar';b.setAttribute('role','status');document.body.prepend(b)}b.innerHTML=h}
+ const newer=(a,b)=>{const p=s=>s.split('.').map(Number);const x=p(a),y=p(b);for(let i=0;i<3;i++){if((x[i]||0)!==(y[i]||0))return(x[i]||0)>(y[i]||0)}return false};
+ async function check(){
+  try{const r=await fetch(PAGES+'version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const j=await r.json();if(!newer(j.version,V))return;
+   if(web)bar(`Neue Version ${j.version} ist da${j.note?': '+j.note:''}. Dein Spielstand bleibt erhalten. <button id="updGo">Jetzt laden</button>`);
+   else bar(`Neue Version ${j.version} ist da${j.note?': '+j.note:''}. <a href="${PAGES}" target="_blank" rel="noopener">Online spielen</a><a href="${DL}">Neue Datei herunterladen</a>`);
+   const g=document.getElementById('updGo');if(g)g.onclick=()=>{dispatchEvent(new Event('pagehide'));location.reload()};
+  }catch(e){}
+ }
+ check();setInterval(check,20*60*1000);
  if(!web)return;
  document.getElementById('appbar').hidden=false;
- if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
  let ev=null;const b=document.getElementById('appInstall');
  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false});
  b.addEventListener('click',async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;b.hidden=true});

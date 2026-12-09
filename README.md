@@ -2,7 +2,9 @@
 
 Ein Wirtschafts- und Betriebsspiel: Du bist der Flughafen Zürich. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt.
 
-**Jetzt spielen:** Lade unter [Releases](../../releases/latest) die Datei `zrh-flughafen-manager.html` herunter und öffne sie mit Doppelklick. Es braucht keine Installation und kein Internet.
+## ▶ Jetzt spielen: https://kevinspillmann2-arch.github.io/zrh-flughafen-manager/
+
+Diesen Link kannst du weitergeben. Er zeigt immer die neueste Version.
 
 ## Was du managst
 
@@ -16,11 +18,13 @@ Ein Wirtschafts- und Betriebsspiel: Du bist der Flughafen Zürich. Airlines flie
 
 ## Auf den Desktop holen
 
-1. Unter [Releases](../../releases/latest) die Datei `zrh-flughafen-manager.html` herunterladen.
-2. Die Datei auf den Desktop ziehen (oder in einen Ordner deiner Wahl).
-3. Doppelklick: Das Spiel öffnet sich im Browser. Der Spielstand wird im Browser gespeichert, also immer mit demselben Browser spielen.
+**Als App (empfohlen):** Öffne den Spiel-Link in Chrome oder Edge und klicke oben auf «Als App installieren». Das Spiel bekommt ein eigenes Fenster und ein Symbol auf dem Desktop bzw. im Startmenü. Es läuft auch offline und **aktualisiert sich selbst**: Gibt es eine neue Version, erscheint oben ein roter Balken mit «Jetzt laden». Der Spielstand bleibt erhalten.
 
-**Als App mit eigenem Fenster:** Wird das Repository über GitHub Pages oder einen anderen Webserver bereitgestellt, erscheint oben der Knopf «Als App installieren» (Chrome und Edge). Manifest, Icons und Offline-Speicher (`manifest.webmanifest`, `icons/`, `sw.js`) sind schon dabei.
+**Als Datei:** Unter [Releases](../../releases/latest) `zrh-flughafen-manager.html` herunterladen, auf den Desktop legen und mit Doppelklick öffnen. Ist online eine neuere Version da, zeigt das Spiel einen Hinweis mit Link zur neuen Datei. Achtung: Die Datei und die Online-Version haben getrennte Spielstände.
+
+## Updates
+
+Jede neue Version erscheint sofort unter dem Spiel-Link und unter [Releases](../../releases). Was sich geändert hat, steht in den Release-Notizen.
 
 ## Technik
 
