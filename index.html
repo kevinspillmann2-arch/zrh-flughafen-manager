@@ -557,6 +557,7 @@ function newGame(){
   else{const mc=Math.max(...base.map(x=>ACT[x.ty].c)),j=ci(mc),cr=SV[k].crew?SV[k].crew[j]:0,vn=SV[k].vn?SV[k].vn[j]:0;r.sh=r.sh.map((x,i)=>x?Math.max(x,cr+(i<2?Math.ceil(cr/2):0)):i<2&&cr&&p.s[i]?cr:x);
    if(!r.sh[2]&&['bag','push','prm','clean','bus'].includes(k))r.sh[2]=SV[k].crew?SV[k].crew[ci(1)]:2;r.v=Math.max(r.v,vn+1)}
   r.hc=Math.ceil((r.sh[0]+r.sh[1]+r.sh[2])/AV*1.03)}
+ {const r=S.res.prm;r.sh=r.sh.map((x,i)=>Math.max(x,[4,4,3][i]));r.v=Math.max(r.v,2);r.hc=Math.ceil(sum(r.sh)/AV*1.03)}
  Object.assign(S.res.cgo,{sh:[0,0,0],v:0,hc:0});
  const sec=S.res.sec;sec.sh=pkq.sec.map(x=>Math.min(120,Math.max(5,Math.ceil(x/2.4*1.1)*5)));sec.hc=Math.ceil(sum(sec.sh)/AV*1.03);
  const chk=S.res.chk;chk.sh=pkq.chk.map(x=>Math.max(2,Math.ceil(x/.8)));chk.hc=Math.ceil(sum(chk.sh)/AV*1.03);
