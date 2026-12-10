@@ -9,7 +9,7 @@ Diesen Link kannst du weitergeben. Er zeigt immer die neueste Version.
 ## Was du managst
 
 - **Drei echte Flughäfen:** Zürich (Pisten 10/28, 14/32, 16/34, Docks A, B/D, E), London Heathrow (zwei parallele Pisten, Terminals 2 bis 5) und Frankfurt (vier Pisten, Terminal 1 bis 3, CargoCity)
-- **3D-Ansicht** mit echten Schatten, Himmel und Sonnenstand passend zur Spielzeit. Jeder Flugzeugtyp hat seine eigene Form, vom Businessjet bis zum doppelstöckigen A380
+- **3D-Ansicht** mit echten Schatten, Himmel und Sonnenstand passend zur Spielzeit. Alle 15 Flugzeugtypen sind nach den echten Massen gebaut: Länge, Spannweite, Höhe, Rumpfquerschnitt, Flügelpfeilung, Triebwerkspositionen, Fahrwerk mit der richtigen Radzahl, Türen und Fensterreihen
 - **Planungstafel:** Flüge auf einer Zeitachse verschieben und den Airlines als Vorschlag schicken. Sie antworten mit Zusage oder Begründung
 - **Eigener Flughafen:** Zeichne Pisten, Rollwege mit Kurven, Vorfelder, Terminals, Standplätze und Enteisungsplätze frei auf ein leeres Feld, oder setze ganze Gate-Reihen mit Fluggastbrücken, fertige Terminal-Bausätze und Gebäude wie Tower, Hangar und Hotel
 - **Mehrere Spielstände**, zum Beispiel einer pro Flughafen, mit Export und Import als Datei
