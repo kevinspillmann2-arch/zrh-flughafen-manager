@@ -1,6 +1,6 @@
 # ZRH Flughafen-Manager
 
-Ein Wirtschafts- und Betriebsspiel: Du führst einen Flughafen. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt. Das Spiel läuft in Echtzeit, auch wenn es geschlossen ist.
+Ein Wirtschafts- und Betriebsspiel: Du führst einen Flughafen. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt. Das Spiel läuft in Echtzeit, auch wenn es geschlossen ist. Mit dem Zeitraffer (bis 1200-fach) geht es schneller.
 
 ## ▶ Jetzt spielen: https://kevinspillmann2-arch.github.io/zrh-flughafen-manager/
 
