@@ -9,7 +9,8 @@ Diesen Link kannst du weitergeben. Er zeigt immer die neueste Version.
 ## Was du managst
 
 - **Drei echte Flughäfen:** Zürich (Pisten 10/28, 14/32, 16/34, Docks A, B/D, E), London Heathrow (zwei parallele Pisten, Terminals 2 bis 5) und Frankfurt (vier Pisten, Terminal 1 bis 3, CargoCity)
-- **Eigener Flughafen:** Zeichne Pisten, Rollwege mit Kurven, Vorfelder, Terminals, Standplätze und Enteisungsplätze frei auf ein leeres Feld
+- **3D-Ansicht:** Den ganzen Flughafen mit Terminals, Fluggastbrücken, Fahrzeugen und Flugzeugen drehen, neigen und zoomen, mit Tag und Nacht
+- **Eigener Flughafen:** Zeichne Pisten, Rollwege mit Kurven, Vorfelder, Terminals, Standplätze und Enteisungsplätze frei auf ein leeres Feld, oder setze fertige Terminal-Bausätze und Gebäude wie Tower, Hangar und Hotel
 - **Mehrere Spielstände**, zum Beispiel einer pro Flughafen, mit Export und Import als Datei
 - **Einstellungen** (Schwierigkeit, Farbschema, Karte) und ein Tutorial für neue Spielstände
 - **Bodenabfertigung** jedes Flugzeugs: Gepäck, Reinigung, Catering, Betankung, Wasser, Pushback, Busse, Bodenstrom, PRM, Fracht, Enteisung
