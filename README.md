@@ -1,6 +1,6 @@
 # ZRH Flughafen-Manager
 
-Ein Wirtschafts- und Betriebsspiel: Du führst einen Flughafen. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt. Das Spiel läuft in Echtzeit, auch wenn es geschlossen ist. Mit dem Zeitraffer (bis 1200-fach) geht es schneller.
+Ein Wirtschafts- und Betriebsspiel: Du führst einen Flughafen. Airlines fliegen nach ihrem Flugplan, du sorgst dafür, dass am Boden alles klappt. Das Spiel läuft in Echtzeit, auch wenn es geschlossen ist. Mit dem Zeitraffer (bis 1200-fach) oder «+1 Tag» geht es schneller.
 
 ## ▶ Jetzt spielen: https://kevinspillmann2-arch.github.io/zrh-flughafen-manager/
 
@@ -9,10 +9,11 @@ Diesen Link kannst du weitergeben. Er zeigt immer die neueste Version.
 ## Was du managst
 
 - **Drei echte Flughäfen:** Zürich (Pisten 10/28, 14/32, 16/34, Docks A, B/D, E), London Heathrow (zwei parallele Pisten, Terminals 2 bis 5) und Frankfurt (vier Pisten, Terminal 1 bis 3, CargoCity)
-- **3D-Ansicht:** Den ganzen Flughafen mit Terminals, Fluggastbrücken, Fahrzeugen und Flugzeugen drehen, neigen und zoomen, mit Tag und Nacht
+- **3D-Ansicht** mit echten Schatten, Himmel und Sonnenstand passend zur Spielzeit. Jeder Flugzeugtyp hat seine eigene Form, vom Businessjet bis zum doppelstöckigen A380
+- **Planungstafel:** Flüge auf einer Zeitachse verschieben und den Airlines als Vorschlag schicken. Sie antworten mit Zusage oder Begründung
 - **Eigener Flughafen:** Zeichne Pisten, Rollwege mit Kurven, Vorfelder, Terminals, Standplätze und Enteisungsplätze frei auf ein leeres Feld, oder setze ganze Gate-Reihen mit Fluggastbrücken, fertige Terminal-Bausätze und Gebäude wie Tower, Hangar und Hotel
 - **Mehrere Spielstände**, zum Beispiel einer pro Flughafen, mit Export und Import als Datei
-- **Einstellungen** (Schwierigkeit, Farbschema, Karte) und ein Tutorial für neue Spielstände
+- **Einstellungen** (Schwierigkeit, Farbschema, Karte) und ein Tutorial zum Mitmachen, bei dem du jeden Schritt selbst ausführst
 - **Bodenabfertigung** jedes Flugzeugs: Gepäck, Reinigung, Catering, Betankung, Wasser, Pushback, Busse, Bodenstrom, PRM, Fracht, Enteisung
 - **Schengen und Nicht-Schengen**, Sicherheits- und Passkontrolle, Umsteiger mit Mindestumsteigezeit
 - **Schichtplan** (Früh, Spät, Nacht), Personal einstellen, Fahrzeuge kaufen, Fremdfirmen mieten
